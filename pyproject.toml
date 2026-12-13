@@ -15,6 +15,7 @@ dev = ["pytest>=8.0", "pytest-qt>=4.4", "ruff>=0.6"]
 
 [project.scripts]
 kawaii-physics-lab = "kawaii_physics_lab.__main__:main"
+kpl-inspect-fbx = "kawaii_physics_lab.io.diagnostics:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
