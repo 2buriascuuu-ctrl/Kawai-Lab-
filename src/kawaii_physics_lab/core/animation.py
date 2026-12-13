@@ -72,6 +72,8 @@ class AnimationTrack:
     def __post_init__(self) -> None:
         if not str(self.node_name).strip():
             raise ValueError("Animation track node name cannot be empty.")
+        if all(series is None for series in (self.positions, self.rotations, self.scales)):
+            raise ValueError("Animation track must contain at least one key series.")
         for name, series, width in (
             ("positions", self.positions, 3),
             ("rotations", self.rotations, 4),
