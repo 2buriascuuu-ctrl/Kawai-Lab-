@@ -1,0 +1,41 @@
+name: Construir instalador Windows
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: windows-2022
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: KawaiiPhysicsLab-v0.4-SourceSnapshot
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          architecture: x64
+
+      - name: Preparar Inno Setup y modelo de prueba
+        shell: pwsh
+        run: |
+          if (-not (Test-Path "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe")) {
+            choco install innosetup -y --no-progress
+          }
+          $glb = Join-Path $env:RUNNER_TEMP "Fox.glb"
+          Invoke-WebRequest -Uri "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/Fox/glTF-Binary/Fox.glb" -OutFile $glb
+          "KPL_FBX_SOURCE_GLB=$glb" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+
+      - name: Compilar, probar y crear instalador
+        shell: pwsh
+        run: ./build_windows.ps1 -Python py
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: KawaiiPhysicsLab-Windows-Installer
+          path: KawaiiPhysicsLab-v0.4-SourceSnapshot/release/*.exe
+          if-no-files-found: error
