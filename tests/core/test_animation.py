@@ -101,7 +101,9 @@ def test_empty_or_invalid_clips_are_rejected():
     with pytest.raises(ValueError):
         AnimationClip("bad duration", 0.0, 25.0, (AnimationTrack("Root", None, None, None),))
     with pytest.raises(ValueError):
-        AnimationClip("bad ticks", 1.0, 0.0, (AnimationTrack("Root", None, None, None),))
+        AnimationClip("bad ticks", 1.0, 0.0, (AnimationTrack("Root", KeySeries((0.0,), ((0, 0, 0),)), None, None),))
+    with pytest.raises(ValueError, match="at least one key series"):
+        AnimationTrack("empty track", None, None, None)
     with pytest.raises(ValueError):
         KeySeries((0.0,), ((0.0, 0.0, 0.0, 0.0),))
 
@@ -124,6 +126,7 @@ def test_frame_time_loop_and_step_boundaries_are_deterministic():
     assert frame_to_seconds(30, 30) == pytest.approx(1.0)
     assert seconds_to_frame(0.5, 30) == 15
     assert seconds_to_frame(0.5 / 30, 30) == 1
+    assert seconds_to_frame(-0.5 / 30, 30) == -1
     assert normalize_clip_time(-1, 2, False) == 0
     assert normalize_clip_time(2, 2, False) == 2
     assert normalize_clip_time(2, 2, True) == 0
