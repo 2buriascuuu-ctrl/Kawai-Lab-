@@ -2,9 +2,9 @@
 
 Clean-start Windows desktop editor for the Blender to FBX to Unreal Engine 4.27 workflow, targeting Kawaii Physics 1.11.1 (20230830-v1.11.1).
 
-> **Status: foundation scaffold.** The HUB shell is an interface prototype. FBX import/export, skeletal skinning, animation playback, physics simulation and Unreal asset automation are not implemented yet.
+> **Status: staged development.** The UI remains a foundation prototype. Stage 1 adds the UI-independent project, collider, and animation domain core. FBX file import/export, skeletal skinning, the 3D viewport, physics simulation, and Unreal asset automation remain unimplemented.
 
-## Initial stack candidate
+## Domain core (Stage 1)\n- Versioned `.kplab` project schema 5 with legacy-field migration and atomic persistence.\n- Validated spherical, capsule, and planar collider records.\n- Animation clip/key records, conservative bone-name aliases, pose sampling, and explicit-FPS timeline helpers.\n- See [Domain Core documentation](docs/DOMAIN_CORE.md) for supported contracts and exclusions.\n\n## Initial stack candidate
 - Python 3.10+
 - PySide6 desktop UI
 - Qt dock widgets for Outliner, Details and Timeline
