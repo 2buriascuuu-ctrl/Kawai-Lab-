@@ -61,6 +61,14 @@ class PhysicsGroup:
     notes: str = ""
     override_keys: list = field(default_factory=list)
 
+    def __post_init__(self) -> None:
+        merged_params = default_params()
+        merged_params.update(self.params or {})
+        self.params = merged_params
+        merged_curves = default_curves()
+        merged_curves.update(self.curves or {})
+        self.curves = merged_curves
+
 
 @dataclass
 class Project:
