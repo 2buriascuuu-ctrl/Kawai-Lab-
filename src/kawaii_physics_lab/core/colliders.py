@@ -30,7 +30,7 @@ class Collider:
     def __post_init__(self) -> None:
         normalized_kind = str(self.kind).lower()
         if normalized_kind not in {"spherical", "capsule", "planar"}:
-            raise ValueError(f"Unknown collider kind: {normalized_kind!r}")
+            raise ValueError(f"unknown collider kind: {normalized_kind!r}")
         object.__setattr__(self, "kind", normalized_kind)
         object.__setattr__(self, "offset_location", _vector3(self.offset_location, "offset_location"))
         object.__setattr__(self, "offset_rotation", _vector3(self.offset_rotation, "offset_rotation"))

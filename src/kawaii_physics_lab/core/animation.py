@@ -21,6 +21,11 @@ class KeySeries:
             raise ValueError("Animation key times and values must have the same non-zero length.")
         if any(not row for row in values) or len({len(row) for row in values}) != 1:
             raise ValueError("Animation key values have inconsistent dimensions.")
+        if len(values[0]) == 4 and any(
+            math.sqrt(sum(component * component for component in row)) <= 1e-12
+            for row in values
+        ):
+            raise ValueError("Rotation keys cannot contain a zero-length quaternion.")
         if not all(math.isfinite(value) for value in times):
             raise ValueError("Animation key times must be finite.")
         if not all(math.isfinite(component) for row in values for component in row):
@@ -344,7 +349,7 @@ def sample_clip_local_transforms(
         if not name:
             continue
         if name in by_name:
-            raise ValueError(f"Duplicate skeleton node name: {name!r}")
+            raise ValueError(f"duplicate skeleton node name: {name!r}")
         by_name[name] = node
     result = {}
     for track in clip.tracks:
