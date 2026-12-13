@@ -28,3 +28,8 @@ A visible UI control is not evidence that its feature is implemented. Each gate 
 
 ## Privacy
 Do not commit private character models, client commission assets, or proprietary game assets to a public repository.
+
+
+## FBX scene import
+
+See [FBX import pipeline](docs/FBX_IMPORT.md) for Python 3.12+ setup, supported Assimp data, import API, validation procedure and current limitations. Import is implemented in `kawaii_physics_lab.io.import_fbx`; FBX export and Unreal asset generation are not part of this stage.
