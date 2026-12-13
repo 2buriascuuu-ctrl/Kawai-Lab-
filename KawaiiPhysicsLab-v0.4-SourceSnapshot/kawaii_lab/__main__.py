@@ -99,7 +99,7 @@ if "--self-test" in sys.argv:
         check("window-title", window.windowTitle() == "Kawaii Physics Lab")
         check("window-logo", not window.windowIcon().isNull())
         mark("assertions-passed")
-        os._exit(0)
+        __import__("ctypes").windll.kernel32.TerminateProcess(__import__("ctypes").c_void_p(-1), 0) if sys.platform == "win32" else os._exit(0)
     except BaseException as exc:
         mark("exception:" + type(exc).__name__ + ":" + str(exc))
         os._exit(3)
