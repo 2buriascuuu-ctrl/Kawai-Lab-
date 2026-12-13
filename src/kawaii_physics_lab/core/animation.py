@@ -163,7 +163,7 @@ class AnimationClip:
 
     @classmethod
     def from_dict(cls, data: dict) -> "AnimationClip":
-        ticks = float(data.get("ticks_per_second", 25.0))
+        ticks = float(data["ticks_per_second"])
         tracks = tuple(AnimationTrack.from_dict(track) for track in data["tracks"])
         return cls(
             str(data["name"]),
@@ -372,7 +372,7 @@ def seconds_to_frame(seconds: float, frames_per_second: float) -> int:
     fps = float(frames_per_second)
     if not math.isfinite(value) or not math.isfinite(fps) or fps <= 0:
         raise ValueError("Seconds must be finite and frames per second must be positive.")
-    return math.floor(value * fps + 0.5)
+    return math.floor(value * fps + 0.5 + 1e-12) if value >= 0 else math.ceil(value * fps - 0.5 - 1e-12)
 
 
 def normalize_clip_time(seconds: float, duration: float, loop: bool) -> float:
