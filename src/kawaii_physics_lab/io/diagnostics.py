@@ -122,7 +122,7 @@ def main(argv: Sequence[str] | None = None) -> int:
 
     try:
         report = build_fbx_report(import_fbx(args.fbx))
-        payload = json.dumps(report, indent=2, ensure_ascii=False) + "\\n"
+        payload = json.dumps(report, indent=2, ensure_ascii=False) + "\n"
         if args.output:
             args.output.parent.mkdir(parents=True, exist_ok=True)
             args.output.write_text(payload, encoding="utf-8")
@@ -130,7 +130,7 @@ def main(argv: Sequence[str] | None = None) -> int:
             sys.stdout.write(payload)
         return 0
     except (FBXImportError, OSError, ValueError) as exc:
-        sys.stderr.write(f"FBX inspection failed: {exc}\\n")
+        sys.stderr.write(f"FBX inspection failed: {exc}\n")
         return 2
 
 
