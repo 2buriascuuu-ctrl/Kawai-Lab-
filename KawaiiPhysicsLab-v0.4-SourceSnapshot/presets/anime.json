@@ -1,0 +1,17 @@
+{
+  "name": "Anime",
+  "description": "Punto de partida editable; ajustar según escala, cadena y movimiento del personaje.",
+  "params": {
+    "damping": 0.12,
+    "stiffness": 0.045,
+    "world_damping_location": 0.62,
+    "world_damping_rotation": 0.65,
+    "radius": 2.0,
+    "limit_angle": 0,
+    "dummy_bone_length": 0.0,
+    "bone_forward_axis": "+X",
+    "update_physics_settings_in_game": true,
+    "planar_constraint": "Disabled",
+    "reset_bone_transform_when_bone_lost": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Movimiento flexible",
+  "description": "Punto de partida editable; ajustar según escala, cadena y movimiento del personaje.",
+  "params": {
+    "damping": 0.07,
+    "stiffness": 0.025,
+    "world_damping_location": 0.5,
+    "world_damping_rotation": 0.55,
+    "radius": 1.8,
+    "limit_angle": 0,
+    "dummy_bone_length": 0.0,
+    "bone_forward_axis": "+X",
+    "update_physics_settings_in_game": true,
+    "planar_constraint": "Disabled",
+    "reset_bone_transform_when_bone_lost": false
+  }
+}

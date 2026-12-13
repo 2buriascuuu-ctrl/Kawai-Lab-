@@ -1,0 +1,44 @@
+{
+  "plugin": "KawaiiPhysics",
+  "repository": "https://github.com/pafuhana1213/KawaiiPhysics",
+  "license": "MIT",
+  "version_name": "1.22.0",
+  "ref": "20261130-v1.22.0",
+  "commit": "82fd57ec0efd761f38218260de58007f2690206b",
+  "source_files": [
+    "Plugins/KawaiiPhysics/Source/KawaiiPhysics/Public/AnimNode_KawaiiPhysics.h",
+    "Plugins/KawaiiPhysics/Source/KawaiiPhysics/Public/KawaiiPhysicsTypes.h"
+  ],
+  "anim_node_properties": [
+    "AdditionalRootBones", "BoneConstraintGlobalComplianceType", "BoneConstraintIterationCountAfterCollision",
+    "BoneConstraintIterationCountBeforeCollision", "BoneConstraintSubdivisionCount",
+    "BoneConstraintSubdivisionFeedbackScale", "BoneConstraints", "BoneConstraintsData",
+    "BoneConstraintsDataAsset", "BoneForwardAxis", "BoneSubdivisionCount", "BoxLimits", "BoxLimitsData",
+    "CapsuleLimits", "CapsuleLimitsData", "CollisionChannelSettings", "CustomExternalForces", "DampingCurveData",
+    "DeltaTime", "DummyBoneLength", "ExcludeBones", "ExternalForces", "Gravity", "IgnoreBoneNamePrefix",
+    "IgnoreBones", "KawaiiPhysicsTag", "LimitAngleCurveData", "LimitsDataAsset", "MergedBoneConstraints",
+    "MirrorDataTableForLimits", "ModifyBones", "PhysicsAssetForLimits", "PhysicsSettings", "PlanarConstraint",
+    "PlanarLimits", "PlanarLimitsData", "RadiusCurveData", "ResetBoneTransformWhenBoneNotFound", "RootBone",
+    "SharedCollisionGroupTag", "SimpleExternalForce", "SimpleWorldCollisionConvexFallbackShape",
+    "SimpleWorldCollisionGatherInterval", "SimpleWorldCollisionGatherRadius", "SimpleWorldCollisionObjectTypes",
+    "SimpleWorldCollisionSharedTag", "SimpleWorldCollisionSkeletalMeshCollision", "SimpleWorldCollisionSource",
+    "SimulationBaseBone", "SimulationSpace", "SkelCompMoveScale", "SphericalLimits", "SphericalLimitsData",
+    "StiffnessCurveData", "SyncBones", "TaperedCapsuleLimits", "TaperedCapsuleLimitsData", "TargetFramerate",
+    "TeleportDistanceThreshold", "TeleportRotationThreshold", "TimeScale", "WarmUpFrames", "WindDirectionNoiseAngle",
+    "WindSampleMode", "WindScale", "WorldDampingLocationCurveData", "WorldDampingRotationCurveData",
+    "bAllowWorldCollision", "bAutoAddChildDummyBoneConstraint", "bBoneSubdivisionCollisionOnly",
+    "bBoneSubdivisionDensifyByRadius", "bEnableWind", "bIgnoreSelfComponent", "bNeedWarmUp",
+    "bOverrideCollisionParams", "bOverrideSimpleWorldCollisionGatherRadius", "bSharedCollisionSource",
+    "bSimpleWorldCollisionGroundCollision", "bSkipMirroredBoneWithExistingCollision", "bUpdatePhysicsSettingsInGame",
+    "bUseDefaultGravityZProjectSetting", "bUseLegacyGravity", "bUseSharedCollision", "bUseSimpleWorldCollision",
+    "bUseWarmUpWhenResetDynamics", "bUseWorldSpaceGravity", "bUseWorldSpaceSimpleExternalForce"
+  ],
+  "physics_settings_properties": [
+    "Damping", "LimitAngle", "LimitAngleMode", "PerAxisLimitAngle", "Radius", "Stiffness",
+    "WorldDampingLocation", "WorldDampingRotation"
+  ],
+  "enums": {
+    "EBoneForwardAxis": ["X_Positive", "X_Negative", "Y_Positive", "Y_Negative", "Z_Positive", "Z_Negative"],
+    "EPlanarConstraint": ["None", "X", "Y", "Z"]
+  }
+}

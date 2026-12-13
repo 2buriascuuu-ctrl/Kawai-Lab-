@@ -1,0 +1,33 @@
+{
+  "plugin": "KawaiiPhysics",
+  "repository": "https://github.com/pafuhana1213/KawaiiPhysics",
+  "license": "MIT",
+  "version_name": "1.11.1",
+  "ref": "20230830-v1.11.1",
+  "commit": "f1a6f4a1bbffbbea86c0ffd87f71cc3d4be2b9b4",
+  "source_files": [
+    "Plugins/KawaiiPhysics/Source/KawaiiPhysics/Public/AnimNode_KawaiiPhysics.h",
+    "Plugins/KawaiiPhysics/Source/KawaiiPhysics/Private/AnimNode_KawaiiPhysics.cpp"
+  ],
+  "anim_node_properties": [
+    "BoneForwardAxis", "CapsuleLimits", "CapsuleLimitsData", "CollisionChannelSettings",
+    "DampingCurveData", "DampingCurve_DEPRECATED", "DummyBoneLength", "ExcludeBones",
+    "Gravity", "IgnoreBoneNamePrefix", "IgnoreBones", "LimitAngleCurveData",
+    "LimitAngleCurve_DEPRECATED", "LimitsDataAsset", "ModifyBones", "OverrideTargetFramerate",
+    "PhysicsSettings", "PlanarConstraint", "PlanarLimits", "PlanarLimitsData", "PreSkelCompTransform",
+    "RadiusCurveData", "RadiusCurve_DEPRECATED", "ResetBoneTransformWhenBoneNotFound", "RootBone",
+    "SphericalLimits", "SphericalLimitsData", "StiffnessCurveData", "StiffnessCurve_DEPRECATED",
+    "TargetFramerate", "TeleportDistanceThreshold", "TeleportRotationThreshold", "TotalBoneLength",
+    "WindScale", "WorldDampingLocationCurveData", "WorldDampingLocationCurve_DEPRECATED",
+    "WorldDampingRotationCurveData", "WorldDampingRotationCurve_DEPRECATED", "bAllowWorldCollision",
+    "bEditing", "bEnableWind", "bIgnoreSelfComponent", "bInitPhysicsSettings", "bOverrideCollisionParams",
+    "bUpdatePhysicsSettingsInGame"
+  ],
+  "physics_settings_properties": [
+    "Damping", "LimitAngle", "Radius", "Stiffness", "WorldDampingLocation", "WorldDampingRotation"
+  ],
+  "enums": {
+    "EBoneForwardAxis": ["X_Positive", "X_Negative", "Y_Positive", "Y_Negative", "Z_Positive", "Z_Negative"],
+    "EPlanarConstraint": ["None", "X", "Y", "Z"]
+  }
+}

@@ -1,0 +1,263 @@
+/* Kawaii Physics Lab — original dark violet / neon rose production theme */
+* {
+    outline: none;
+}
+QWidget {
+    background: #100D18;
+    color: #F8EDF5;
+    font-family: "Segoe UI", "Yu Gothic UI", sans-serif;
+    font-size: 10pt;
+}
+QMainWindow, QDialog { background: #100D18; }
+QMenuBar {
+    background: #171221;
+    color: #F8EDF5;
+    border-bottom: 1px solid #49304E;
+    padding: 3px;
+}
+QMenuBar::item { padding: 8px 13px; border-radius: 4px; }
+QMenuBar::item:selected { background: #2B2035; color: #FFFFFF; }
+QMenu {
+    background: #21192B;
+    color: #F8EDF5;
+    border: 1px solid #49304E;
+    border-radius: 6px;
+    padding: 5px;
+}
+QMenu::item { padding: 8px 28px 8px 14px; border-radius: 4px; }
+QMenu::item:selected { background: #49263F; color: #FFFFFF; }
+QMenu::separator { height: 1px; background: #49304E; margin: 5px 8px; }
+QTabWidget::pane {
+    border: 1px solid #49304E;
+    border-radius: 6px;
+    top: -1px;
+    background: #171221;
+}
+QTabBar::tab {
+    background: #21192B;
+    color: #B9AABC;
+    padding: 9px 15px;
+    margin-right: 2px;
+    border: 1px solid #49304E;
+    border-bottom: 2px solid #49304E;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+QTabBar::tab:selected {
+    background: #2B2035;
+    color: #FFFFFF;
+    border-bottom: 2px solid #FF3B9D;
+}
+QTabBar::tab:hover { color: #FFFFFF; border-top-color: #A56BFF; }
+QGroupBox {
+    border: 1px solid #49304E;
+    border-radius: 7px;
+    margin-top: 13px;
+    padding: 13px 9px 9px 9px;
+    font-weight: 600;
+    color: #F8EDF5;
+}
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 12px;
+    padding: 0 7px;
+    color: #A56BFF;
+}
+QPushButton {
+    background: #2B2035;
+    border: 1px solid #49304E;
+    border-radius: 5px;
+    padding: 7px 12px;
+    color: #F8EDF5;
+}
+QPushButton:hover {
+    background: #49263F;
+    border-color: #FF3B9D;
+}
+QPushButton:pressed {
+    background: #351629;
+    border-color: #E83286;
+}
+QPushButton:disabled {
+    color: #81758B;
+    background: #171221;
+    border-color: #302839;
+}
+QPushButton:checked {
+    background: #49263F;
+    border-color: #FF3B9D;
+    color: #FFFFFF;
+}
+QToolButton {
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    padding: 6px;
+    color: #F8EDF5;
+}
+QToolButton:hover { background: #2B2035; border-color: #49304E; }
+QToolButton:pressed { background: #49263F; }
+QLineEdit, QTextEdit, QPlainTextEdit, QSpinBox, QDoubleSpinBox, QComboBox,
+QTreeWidget, QListWidget, QTableWidget {
+    background: #100D18;
+    border: 1px solid #49304E;
+    border-radius: 5px;
+    padding: 5px 7px;
+    color: #F8EDF5;
+    selection-background-color: #49263F;
+    selection-color: #FFFFFF;
+}
+QLineEdit:focus, QTextEdit:focus, QPlainTextEdit:focus, QSpinBox:focus,
+QDoubleSpinBox:focus, QComboBox:focus, QTreeWidget:focus, QListWidget:focus,
+QTableWidget:focus {
+    border: 1px solid #FF3B9D;
+}
+QComboBox::drop-down {
+    border: none;
+    width: 20px;
+    subcontrol-origin: padding;
+    subcontrol-position: right center;
+}
+QComboBox QAbstractItemView {
+    background: #21192B;
+    border: 1px solid #49304E;
+    selection-background-color: #49263F;
+}
+QTreeWidget::item, QListWidget::item { padding: 5px; border-radius: 3px; }
+QTreeWidget::item:selected, QListWidget::item:selected {
+    background: #49263F;
+    color: #FFFFFF;
+}
+QTreeWidget::item:hover, QListWidget::item:hover { background: #2B2035; }
+QHeaderView::section {
+    background: #21192B;
+    color: #B9AABC;
+    border: none;
+    border-right: 1px solid #49304E;
+    padding: 7px;
+}
+QCheckBox { spacing: 8px; color: #F8EDF5; }
+QCheckBox::indicator, QRadioButton::indicator {
+    width: 15px; height: 15px;
+    border: 1px solid #49304E;
+    border-radius: 3px;
+    background: #100D18;
+}
+QCheckBox::indicator:checked { background: #FF3B9D; border-color: #FF7EBD; }
+QRadioButton::indicator { border-radius: 8px; }
+QRadioButton::indicator:checked { background: #FF3B9D; border-color: #FF7EBD; }
+QSlider::groove:horizontal {
+    height: 5px;
+    background: #49304E;
+    border-radius: 2px;
+}
+QSlider::handle:horizontal {
+    background: #FF3B9D;
+    width: 14px;
+    height: 14px;
+    margin: -5px 0;
+    border-radius: 7px;
+}
+QSlider::handle:horizontal:hover { background: #FF78B9; }
+QStatusBar {
+    background: #171221;
+    color: #B9AABC;
+    border-top: 1px solid #49304E;
+    min-height: 24px;
+}
+QScrollBar:vertical {
+    background: #171221;
+    width: 11px;
+    margin: 2px;
+    border-radius: 4px;
+}
+QScrollBar::handle:vertical {
+    background: #49304E;
+    min-height: 26px;
+    border-radius: 4px;
+}
+QScrollBar::handle:vertical:hover { background: #7651C8; }
+QScrollBar:horizontal {
+    background: #171221;
+    height: 11px;
+    margin: 2px;
+}
+QScrollBar::handle:horizontal {
+    background: #49304E;
+    min-height: 26px;
+    border-radius: 4px;
+}
+QToolTip {
+    background: #21192B;
+    color: #FFFFFF;
+    border: 1px solid #A56BFF;
+    padding: 7px;
+}
+QToolBar {
+    background: #171221;
+    border: none;
+    border-bottom: 1px solid #49304E;
+    spacing: 5px;
+    padding: 5px;
+}
+QToolBar::separator { width: 1px; background: #49304E; margin: 4px 7px; }
+QDockWidget {
+    titlebar-close-icon: url(nothing);
+    titlebar-normal-icon: url(nothing);
+    border: 1px solid #49304E;
+}
+QDockWidget::title {
+    background: #21192B;
+    color: #F8EDF5;
+    text-align: left;
+    padding: 8px 10px;
+    border-bottom: 1px solid #49304E;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+}
+QDockWidget::close-button, QDockWidget::float-button {
+    background: #49304E;
+    border-radius: 3px;
+    padding: 2px;
+}
+QDockWidget::close-button:hover, QDockWidget::float-button:hover {
+    background: #FF3B9D;
+}
+#kplBrandTitle {
+    color: #FFFFFF;
+    font-size: 12pt;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+    padding: 0 12px;
+}
+#kplBrandLogo {
+    background: transparent;
+    padding: 0 6px;
+}
+#kplPanelHeading, #kplWorkspaceLabel, #kplTimelineTitle {
+    color: #A56BFF;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+}
+#kplInspectorNote, #kplTimelineStatus, #kplPersistentViewportHint {
+    color: #B9AABC;
+    background: #21192B;
+    border: 1px solid #49304E;
+    border-radius: 5px;
+    padding: 8px;
+}
+#kplViewportNavigationHint {
+    color: #B9AABC;
+    background: #171221;
+    border: 1px solid #49304E;
+    border-radius: 4px;
+    padding: 4px 8px;
+    font-size: 9pt;
+}
+#kplViewportEmptyHint {
+    color: #B9AABC;
+    background: #171221;
+    border: 1px dashed #7651C8;
+    border-radius: 6px;
+    padding: 8px 12px;
+}
