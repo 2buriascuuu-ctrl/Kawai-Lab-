@@ -199,12 +199,9 @@ def build_bone_alias_map(source_track_names: Any, target_names: Any) -> dict[str
         normalized_targets.setdefault(_normalized_bone_name(name), []).append(name)
     result = {}
     for source in {str(name) for name in source_track_names}:
-        if target_counts.get(source) == 1:
-            result[source] = source
-            continue
         normalized = _normalized_bone_name(source)
         matches = normalized_targets.get(normalized, [])
-        if len(matches) == 1:
+        if len(matches) == 1 and target_counts.get(matches[0]) == 1:
             result[source] = matches[0]
     return result
 
