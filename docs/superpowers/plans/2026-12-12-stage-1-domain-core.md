@@ -59,6 +59,7 @@
 - [ ] Write test_project_roundtrip_preserves_all_supported_fields: include a group, bone rotation, animation path, all three collider dictionaries, preset, global physics, simulation config, layout and viewport state; save/load and compare every field.
 - [ ] Write test_legacy_v1_and_v2_group_fields_migrate_to_schema_5: cover radius -> collision_radius, reset_bone_transform_when_bone_lost -> reset_bone_transform_when_bone_not_found, and default override_keys.
 - [ ] Write test_future_project_schema_is_rejected: version 6 raises ValueError with an actionable message.
+- [ ] Write test_non_object_project_document_is_rejected: list, string, and null roots raise a clear ValueError.
 - [ ] Write test_atomic_save_failure_preserves_existing_project: simulate failure during replacement/write; assert prior bytes remain unchanged and temporary files are cleaned.
 - [ ] Write test_backup_retention_keeps_latest_twenty: backup mode preserves the newest 20.
 - [ ] Run pytest tests/core/test_project.py -q; expected FAIL before implementation.
@@ -104,6 +105,7 @@
 - No Assimp import at module import time. Assimp-specific file loading is deferred to the FBX integration stage.
 
 - [ ] Write test_key_series_roundtrip_and_rejects_invalid_dimensions_or_nonfinite_values.
+- [ ] Write test_duplicate_key_times_are_deterministic_and_zero_quaternions_are_handled_safely: duplicate timestamps follow the source's right-side search behavior; zero-length quaternion inputs produce finite normalized output or a clear validation error, never NaN.
 - [ ] Write test_clip_roundtrip_preserves_tracks_and_source_metadata.
 - [ ] Write test_sampling_interpolates_translation_and_scale.
 - [ ] Write test_sampling_uses_shortest_path_quaternion_slerp.
@@ -111,7 +113,7 @@
 - [ ] Write test_sampling_preserves_unanimated_transform_components.
 - [ ] Write test_sampling_rejects_duplicate_node_names_missing_tracks_and_nonfinite_time.
 - [ ] Write test_alias_mapping_only_accepts_unique_normalized_names.
-- [ ] Write test_empty_or_invalid_clips_are_rejected.
+- [ ] Write test_empty_or_invalid_clips_are_rejected, including non-finite/zero duration, non-positive tick rate, and empty track collection.
 - [ ] Write test_frame_time_loop_and_step_boundaries_are_deterministic: explicit FPS, frame-to-seconds conversion, clamping without loop, wrapping with loop, signed one-frame stepping.
 - [ ] Run pytest tests/core/test_animation.py -q; expected FAIL before implementation.
 - [ ] Implement immutable records and JSON conversion from the v0.4.3 behavior. Preserve the 25 ticks/second fallback only for source animation objects; serialized clips require finite positive duration and tick rate.
