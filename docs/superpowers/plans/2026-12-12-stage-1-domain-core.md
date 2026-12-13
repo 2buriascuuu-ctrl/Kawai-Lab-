@@ -99,7 +99,7 @@
 
 **Interfaces**
 - Immutable KeySeries(times, values), AnimationTrack(node_name, positions, rotations, scales), AnimationClip(name, duration, ticks_per_second, tracks, source_path="").
-- AnimationClip.duration_seconds -> float; each record provides from_dict() and to_dict().
+- Each record provides from_dict()/to_dict(); KeySeries.from_assimp(channel, component, width), AnimationTrack.from_assimp(channel), and AnimationClip.from_assimp(animation, source_path="") accept Assimp-like objects by duck typing without importing Assimp. AnimationClip.duration_seconds -> float.
 - Pure functions: extract_animation_clips(animations, source_path=""), build_bone_alias_map(source_track_names, target_names) -> dict, retarget_clip_to_rig(clip, target_names) -> tuple[AnimationClip, list[str]], sample_clip_local_transforms(clip, nodes, seconds) -> dict[str, numpy.ndarray].
 - Sampling accepts seconds, converts to ticks internally, clamps to clip duration, linearly interpolates position/scale, and uses shortest-path quaternion slerp.
 - No Assimp import at module import time. Assimp-specific file loading is deferred to the FBX integration stage.
