@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="220" viewBox="0 0 920 220">
+  <rect width="920" height="220" rx="18" fill="#f3e9da"/>
+  <g transform="translate(18 18)">
+    <rect x="2" y="2" width="184" height="184" rx="42" fill="#fbf5ea" stroke="#55303a" stroke-width="3"/>
+    <path d="M42 132 C28 100 50 48 92 44 C126 41 151 67 141 94 C132 119 98 123 82 105 C68 89 77 67 98 62 C119 57 134 75 126 93" fill="none" stroke="#a8863f" stroke-width="13" stroke-linecap="round"/>
+  </g>
+  <g fill="#25141d" font-family="Segoe UI, sans-serif" font-weight="800">
+    <text x="230" y="112" font-size="58" letter-spacing="3">KAWAII</text>
+  </g>
+  <text x="560" y="112" fill="#a8863f" font-family="Segoe UI, sans-serif" font-size="58" font-weight="800" letter-spacing="2">PHYSICS</text>
+  <text x="232" y="161" fill="#55303a" font-family="Consolas, sans-serif" font-size="29" font-weight="600" letter-spacing="11">LAB</text>
+</svg>
